@@ -1,0 +1,132 @@
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 20px 0;
+    transition: all 0.3s ease;
+}
+
+.nav--scrolled {
+    background: rgba(9, 9, 11, 0.8);
+    backdrop-filter: blur(20px);
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.nav__container {
+    display: flex;
+    justify-content: space-between;
+    /* Layout 3 Kolom */
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* Logo Styling */
+.nav__brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.nav__logo-icon {
+    color: var(--text-main);
+}
+
+.nav__logo-text {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.nav__logo-text .accent {
+    color: var(--accent-main);
+}
+
+/* Center Nav Links */
+.nav__center {
+    display: flex;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 6px;
+    border-radius: 50px;
+    gap: 4px;
+}
+
+.nav__link {
+    background: transparent;
+    color: var(--text-muted);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.nav__link:hover {
+    color: var(--text-main);
+}
+
+.nav__link.active {
+    background: var(--bg-card);
+    color: var(--text-main);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Right Actions */
+.nav__actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav__contact {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--glass);
+    border: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-main);
+    transition: all 0.2s;
+}
+
+.nav__contact:hover {
+    background: var(--accent-main);
+    color: var(--bg-primary);
+}
+
+.nav__cta {
+    background: var(--text-main);
+    color: var(--bg-primary);
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.nav__cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
+}
+
+@media (max-width: 768px) {
+    .nav__center {
+        display: none;
+    }
+
+    .nav__cta {
+        display: none;
+    }
+
+    .nav__container {
+        padding: 0 20px;
+    }
+}

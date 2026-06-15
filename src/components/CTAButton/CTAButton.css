@@ -1,0 +1,79 @@
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    font-family: inherit;
+    text-decoration: none;
+}
+
+.cta-button--normal {
+    padding: 14px 28px;
+    font-size: 0.95rem;
+}
+
+.cta-button--large {
+    padding: 18px 36px;
+    font-size: 1.1rem;
+}
+
+/* Primary Variant */
+.cta-button--primary {
+    background: linear-gradient(135deg, var(--accent-primary) 0%, var(--gradient-end) 100%);
+    color: white;
+    box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+}
+
+.cta-button--primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(16, 185, 129, 0.4);
+}
+
+.cta-button--primary:active {
+    transform: translateY(0);
+}
+
+/* Secondary Variant */
+.cta-button--secondary {
+    background: var(--card-bg);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+.cta-button--secondary:hover {
+    background: var(--secondary-bg);
+    border-color: var(--accent-primary);
+}
+
+/* Outline Variant */
+.cta-button--outline {
+    background: transparent;
+    color: var(--accent-primary);
+    border: 2px solid var(--accent-primary);
+}
+
+.cta-button--outline:hover {
+    background: rgba(16, 185, 129, 0.1);
+    transform: translateY(-2px);
+}
+
+.cta-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+.cta-button svg {
+    transition: transform 0.3s ease;
+}
+
+.cta-button:hover svg {
+    transform: translateX(4px);
+}
